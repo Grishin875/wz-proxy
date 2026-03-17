@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Installer>
+    <Name>WzProxy</Name>
+    <Version>1.0.0</Version>
+    <Title>WzProxy - Telegram WebSocket Proxy</Title>
+    <Publisher>WzProxy</Publisher>
+    <StartMenuDir>WzProxy</StartMenuDir>
+    <TargetDir>@ApplicationsDir@/WzProxy</TargetDir>
+    <InstallActionColumnVisible>false</InstallActionColumnVisible>
+    <RunProgram>@TargetDir@/WzProxy.exe</RunProgram>
+    <RunProgramDescription>Launch WzProxy</RunProgramDescription>
+    <WizardStyle>Modern</WizardStyle>
+    <WizardDefaultWidth>800</WizardDefaultWidth>
+    <WizardDefaultHeight>600</WizardDefaultHeight>
+</Installer>

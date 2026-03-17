@@ -1,0 +1,24 @@
+<Configuration>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>C:\Users\gkiri\OneDrive\Рабочий стол\tg-mac-os-windows-linux-proxy\tg-ws-proxy-cpp\dist\WzProxy-portable</HostFolder>
+      <SandboxFolder>C:\WzProxy</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>C:\Users\gkiri\OneDrive\Рабочий стол\tg-mac-os-windows-linux-proxy\tg-ws-proxy-cpp\sandbox</HostFolder>
+      <SandboxFolder>C:\SandboxSetup</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>C:\Users\gkiri\AppData\Roaming\Telegram Desktop</HostFolder>
+      <SandboxFolder>C:\Telegram</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+  <LogonCommand>
+    <Command>powershell.exe -ExecutionPolicy Bypass -File C:\SandboxSetup\setup.ps1</Command>
+  </LogonCommand>
+  <Networking>Enable</Networking>
+  <vGPU>Enable</vGPU>
+</Configuration>

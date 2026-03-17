@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package>
+    <DisplayName>WzProxy</DisplayName>
+    <Description>Telegram WebSocket Bridge Proxy — bypasses MTProto blocking via WebSocket tunnel</Description>
+    <Version>1.0.0</Version>
+    <ReleaseDate>2025-01-01</ReleaseDate>
+    <Default>true</Default>
+    <Script>installscript.qs</Script>
+</Package>
